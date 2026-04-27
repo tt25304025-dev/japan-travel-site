@@ -1,13 +1,14 @@
-# Backend
+# Backend build artifacts
 backend/target/
 backend/.mvn/wrapper/maven-wrapper.jar
 
-# Local overrides (optional)
-application-local.properties
-.env
-.env.local
+# Frontend files bundled into JAR during build (generated — do not commit)
+backend/src/main/resources/static/
 
-# Uploads created at runtime
+# Local environment secrets — NEVER commit
+application-local.properties
+
+# Uploads created at runtime (ephemeral on Render)
 uploads/
 backend/uploads/
 
@@ -18,3 +19,8 @@ backend/uploads/
 # OS
 Thumbs.db
 .DS_Store
+
+# Quarantine — review before deleting permanently
+# quarantine/    (uncomment to exclude from git; keep for now to review)
+config.bat
+node_modules
